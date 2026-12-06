@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ahmedalali.ajenglish",
+      "sha256_cert_fingerprints": [
+        "07:37:BD:7B:AB:9B:7C:24:F4:0A:EE:D2:92:A2:E7:BF:93:9D:16:F6:03:25:9B:04:A6:3D:59:C0:59:FC:BC:44"
+      ]
+    }
+  }
+]
